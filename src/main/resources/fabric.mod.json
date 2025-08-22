@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "coven",
+	"version": "${version}",
+	"name": "Coven Mod",
+	"description": "Wish no more, Orynn provides for the Coven!",
+	"authors": [
+		"Orynn"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/coven/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.orynn.coven.CovenMod"
+		],
+		"fabric-datagen": [
+			"net.orynn.coven.CovenModDataGenerator"
+		],
+		"client": [
+			"net.orynn.coven.CovenModClient"
+		]
+	},
+	"mixins": [
+		"coven.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
