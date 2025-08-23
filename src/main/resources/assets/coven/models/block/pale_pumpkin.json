@@ -1,3 +1,7 @@
-{ "parent": "minecraft:block/cube_all",
-  "textures": { "all": "coven:block/pale_pumpkin" }
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "coven:block/pale_pumpkin_top",
+    "side": "coven:block/pale_pumpkin_side"
+  }
 }

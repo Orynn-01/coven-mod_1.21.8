@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "coven:pale_pumpkin",
+    "minecraft:sugar",
+    "minecraft:egg"
+  ],
+  "result": { "id": "coven:pale_pumpkin_pie", "count": 1 }
+}
